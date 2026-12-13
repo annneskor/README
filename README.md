@@ -36,13 +36,13 @@
 - **Красный цвет** — столик занят.
 - **Серый цвет** — столик не подходит по количеству гостей.
 
-![Главное окно со столиками]<img width="1078" height="598" alt="image" src="https://github.com/user-attachments/assets/c5181058-7677-4c26-9c88-6b0051305b12" />
+<img width="1078" height="598" alt="image" src="https://github.com/user-attachments/assets/c5181058-7677-4c26-9c88-6b0051305b12" />
 
 
 ### Панель администратора
 Открывается по кнопке «Админ-панель». Содержит две вкладки: «Брони» (общий список) и «Пользователи» (список клиентов).
 
-![Админ-панель]<img width="1044" height="574" alt="image" src="https://github.com/user-attachments/assets/90533619-9de8-4d6f-90ae-2a1d33b92560" />
+<img width="1044" height="574" alt="image" src="https://github.com/user-attachments/assets/90533619-9de8-4d6f-90ae-2a1d33b92560" />
 
 
 ---
